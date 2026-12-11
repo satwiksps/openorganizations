@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
       SITE_URL: ${{ vars.SITE_URL || 'https://openorganizations.site' }}
@@ -36,8 +36,9 @@ jobs:
       - run: pnpm test
       - run: pnpm build
       - run: pnpm data:validate
-      - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm test:ui
+        env:
+          PLAYWRIGHT_CHANNEL: chrome
       - name: Save build metadata and downloadable source
         uses: actions/upload-artifact@v7
         with:
