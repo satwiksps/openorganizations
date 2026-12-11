@@ -1,12 +1,13 @@
 import { resolve } from 'node:path'
 import { ROOT, atomicWriteJson, cleanText, httpUrl, validateSnapshot } from './build-data.mjs'
+import { retainMissingSource } from './snapshot-fallback.mjs'
 const REPOSITORY = 'Jaydeep869/SOB_Organizations'
 const PINNED_REVISION = '8c73ebd590c90f68660ba8b8a629299c84641ebe'
 const args = process.argv.slice(2)
 const requestedRef = args.includes('--ref') ? args[args.indexOf('--ref') + 1] : PINNED_REVISION
 async function fetchText(url) {
   const response = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'OpenOrganizations data importer' } })
-  if (!response.ok) throw new Error(`Fetch ${url}: HTTP ${response.status}`)
+  if (!response.ok) throw Object.assign(new Error(`Fetch ${url}: HTTP ${response.status}`), { status: response.status })
   return response.text()
 }
 async function main() {
@@ -39,4 +40,5 @@ async function main() {
   await atomicWriteJson(resolve(ROOT, 'data/sob.json'), snapshot)
   console.log(`Imported ${organizations.length} SoB organizations with historical project titles from ${revision}.`)
 }
-main().catch(error => { console.error(`SoB import failed; existing snapshot preserved. ${error.message}`); process.exitCode = 1 })
+main().catch(error => retainMissingSource(error, resolve(ROOT, 'data/sob.json'), { enabled: args.includes('--retain-missing-source') }))
+  .catch(error => { console.error(`SoB import failed; existing snapshot preserved. ${error.message}`); process.exitCode = 1 })

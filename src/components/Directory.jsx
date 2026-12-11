@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "gatsby";
 import { ArrowRight, Grid2X2, Search, SlidersHorizontal, X } from "lucide-react";
+import { Footer } from "./PageLayout";
+import JourneyNav from "./JourneyNav";
 import FilterSidebar from "./FilterSidebar";
 import OrganizationCard from "./OrganizationCard";
 import AdSlot from "./AdSlot";
@@ -32,10 +34,9 @@ export default function Directory({ organizations = [], programs = [], generated
     const readLocation = () => {
       const next = parseDirectoryQuery(window.location.search);
       if (next.program !== "all" && !programs.some(program => program.id === next.program)) next.program = "all";
-      next.applicationsOpen = false;
       next.page = 1;
       setWindowSize({ key: serializeDirectoryQuery(next), count: PAGE_SIZE });
-    setFilters(next);
+      setFilters(next);
     };
     readLocation();
     setHydrated(true);
@@ -125,7 +126,7 @@ export default function Directory({ organizations = [], programs = [], generated
         <nav className="sidebar-nav" aria-label="Main navigation"><Link to="/" onClick={resetFilters} className="is-active" aria-current="page"><Grid2X2 size={16} aria-hidden="true" />Organizations</Link><Link to="/programs/">Programs<span>{programs.length}</span></Link></nav>
         <FilterSidebar {...sidebarProps} />
         <Link className="sidebar-proposals" to="/proposals/">Proposals <ArrowRight size={14}/></Link>
-        <div className="sidebar-footer"><nav aria-label="Information"><Link to="/about/">About</Link><Link to="/sources/">Data & sources</Link><Link to="/privacy/">Privacy</Link></nav><CommunityFooter/></div>
+        <div className="sidebar-footer"><nav aria-label="Information"><Link to="/about/">About</Link><Link to="/sources/">Data & sources</Link><Link to="/contributing/">Contributor guide</Link><Link to="/contact/">Contact</Link><Link to="/privacy/">Privacy</Link></nav><CommunityFooter/></div>
       </aside>
 
       <main className="directory-main" id="main-content" tabIndex={-1}>
@@ -141,14 +142,15 @@ export default function Directory({ organizations = [], programs = [], generated
         </header>
 
         <section className="directory-results" aria-label="Organizations">
+          <JourneyNav/><div className="directory-welcome"><p>Find a project that fits your interests. Explore its history, meet its community, and plan your first contribution.</p><Link to="/start/">Find your starting point →</Link></div>
           {activeProgram && <details className="directory-history"><summary>{activeProgram.label} project history & coverage</summary><ProjectChart records={organizations.flatMap(org => org.participations.filter(p => p.program === activeProgram.id))} program={activeProgram.id}/><p>{activeProgram.coverage} <a href={activeProgram.url} target="_blank" rel="noreferrer">Official program ↗</a></p></details>}
           <div className="directory-toolbar"><p className="result-count" role="status" aria-live="polite"><strong>{matching.length.toLocaleString("en-US")}</strong> {matching.length === 1 ? "organization" : "organizations"}{activeProgram && <span> in {activeProgram.label}</span>}</p><div className="directory-toolbar-actions"><button ref={filterTriggerRef} type="button" className="mobile-filter-button filter-button" onClick={() => setMobileOpen(true)} aria-haspopup="dialog"><SlidersHorizontal size={16} aria-hidden="true" />Filters{filterCount > 0 && <span>{filterCount}</span>}</button><label className="sort-control"><span>Sort by</span><select aria-label="Sort organizations" value={filters.sort} onChange={event => updateFilters({ sort: event.target.value })}><option value="name">Name A–Z</option><option value="recent">Most recent year</option></select></label></div></div>
-          {(filterCount > 0 || filters.q) && <div className="active-filters" aria-label="Applied filters">{filters.q && <button type="button" className="filter-chip" onClick={() => updateFilters({ q: "" })} aria-label={`Remove search: ${filters.q}`}>Search: {filters.q}<X size={12} aria-hidden="true" /></button>}{Object.entries(FACET_LABELS).flatMap(([key, label]) => filters[key].map(value => <button key={`${key}-${value}`} type="button" className="filter-chip" onClick={() => toggleFilter(key, value)} aria-label={`Remove ${label.toLowerCase()} filter: ${value}`}>{value}<X size={12} aria-hidden="true" /></button>))}{filters.applicationsOpen && <button type="button" className="filter-chip" onClick={() => updateFilters({ applicationsOpen: false })}>Applications open<X size={12} aria-hidden="true" /></button>}<button type="button" className="reset-filters" onClick={resetFilters}>Clear all</button></div>}
+          {(filterCount > 0 || filters.q || filters.applicationsOpen) && <div className="active-filters" aria-label="Applied filters">{filters.q && <button type="button" className="filter-chip" onClick={() => updateFilters({ q: "" })} aria-label={`Remove search: ${filters.q}`}>Search: {filters.q}<X size={12} aria-hidden="true" /></button>}{Object.entries(FACET_LABELS).flatMap(([key, label]) => filters[key].map(value => <button key={`${key}-${value}`} type="button" className="filter-chip" onClick={() => toggleFilter(key, value)} aria-label={`Remove ${label.toLowerCase()} filter: ${value}`}>{value}<X size={12} aria-hidden="true" /></button>))}{filters.applicationsOpen && <button type="button" className="filter-chip" onClick={() => updateFilters({ applicationsOpen: false })}>Applications open<X size={12} aria-hidden="true" /></button>}<button type="button" className="reset-filters" onClick={resetFilters}>Clear all</button></div>}
           <div ref={resultsRef} tabIndex={-1} className="results-focus-target">
             {visibleItems.length ? <div className="organization-grid">{visibleItems.map((organization,index) => <React.Fragment key={organization.id}><OrganizationCard organization={organization} filters={filters} programs={programs} today={today} />{[7,19].includes(index) && visibleItems.length > index + 1 && <AdSlot placement="directory"/>}</React.Fragment>)}</div> : <div className="empty-state"><Search size={32} aria-hidden="true" /><h2>No organizations found</h2><p>{filters.applicationsOpen ? "No verified open applications match these filters. Explore participation history or check the official program pages for new rounds." : "Try a different search or remove a filter to discover more communities."}</p><button type="button" onClick={resetFilters}>Reset filters</button><Link to="/programs/">Explore programs<ArrowRight size={15} aria-hidden="true" /></Link></div>}
           </div>
           {matching.length > 0 && <div className="directory-load-more" ref={loadMoreRef}><p aria-live="polite">Showing {visibleItems.length.toLocaleString("en-US")} of {matching.length.toLocaleString("en-US")} organizations</p>{hasMore ? <button type="button" onClick={loadMore}>Load more organizations</button> : <p>You’ve reached the end.</p>}</div>}
-          <div className="mobile-star-footer"><CommunityFooter compact/></div>
+          <div className="mobile-star-footer"><CommunityFooter compact/><Footer/></div>
           <p className="directory-data-note"><Link to="/sources/">Check our sources and coverage.</Link></p>
         </section>
       </main>

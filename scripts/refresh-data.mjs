@@ -12,7 +12,7 @@ export function runNodeScript(script, args = [], root = ROOT) {
   })
 }
 
-export async function refreshData({ pinned = false, root = ROOT, run = runNodeScript } = {}) {
+export async function refreshData({ pinned = false, retainMissingSource = false, root = ROOT, run = runNodeScript } = {}) {
   const names = ['gsoc.json', 'sob.json', 'supplemental.json', 'directory.json']
   const originals = new Map()
   for (const name of names) {
@@ -22,7 +22,7 @@ export async function refreshData({ pinned = false, root = ROOT, run = runNodeSc
   try {
     // These are CLI adapters, not importable APIs. Never evaluate upstream code.
     await run('import-gsoc.mjs', pinned ? [] : ['--ref', 'master'], root)
-    await run('import-sob.mjs', pinned ? [] : ['--ref', 'main'], root)
+    await run('import-sob.mjs', [...(pinned ? [] : ['--ref', 'main']), ...(retainMissingSource ? ['--retain-missing-source'] : [])], root)
     // Supplemental repository pins are changed after source-specific review.
     await run('import-supplemental.mjs', [], root)
     await run('build-data.mjs', [], root)
@@ -45,6 +45,6 @@ export async function refreshData({ pinned = false, root = ROOT, run = runNodeSc
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2)
-  if (args.some(argument => argument !== '--pinned')) { console.error('Usage: node scripts/refresh-data.mjs [--pinned]'); process.exitCode = 1 }
-  else refreshData({ pinned: args.includes('--pinned') }).catch(error => { console.error(error.message); process.exitCode = 1 })
+  if (args.some(argument => !['--pinned', '--retain-missing-source'].includes(argument))) { console.error('Usage: node scripts/refresh-data.mjs [--pinned] [--retain-missing-source]'); process.exitCode = 1 }
+  else refreshData({ pinned: args.includes('--pinned'), retainMissingSource: args.includes('--retain-missing-source') }).catch(error => { console.error(error.message); process.exitCode = 1 })
 }

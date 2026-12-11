@@ -112,7 +112,7 @@ export async function postbuild({ root = ROOT, siteUrl = productionSiteUrl(), ad
   const routes = builtFiles.filter(path => path.endsWith(`${sep}index.html`)).map(path => {
     const page = unixPath(relative(output, dirname(path)))
     return page ? `/${page}/` : '/'
-  }).filter(route => !/^\/404\//.test(route)).sort()
+  }).filter(route => !/^\/404\//.test(route) && !['/workspace/', '/compare/'].includes(route)).sort()
   if (routes.length > 50000) throw new Error('More than 50,000 pages: split the sitemap before deployment')
   const origin = productionSiteUrl(siteUrl)
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map(route => `  <url><loc>${escapeXml(`${origin}${encodeURI(route)}`)}</loc></url>`).join('\n')}\n</urlset>\n`

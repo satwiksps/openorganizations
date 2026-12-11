@@ -6,13 +6,14 @@ export default function SEO({ title = "Explore open-source organizations", descr
   const { site } = useStaticQuery(graphql`query OpenOrganizationsSiteUrl { site { siteMetadata { siteUrl } } }`)
   const origin = site.siteMetadata.siteUrl
   const fullTitle = `${title} | OpenOrganizations`
+  const publisher = process.env.GATSBY_ADSENSE_CLIENT || advertising.publisherId || ''
   return <>
     <html lang="en" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#dc6b18" />
-    <meta name="google-adsense-account" content={advertising.publisherId} />
+    {/^ca-pub-\d{16}$/.test(publisher) && <meta name="google-adsense-account" content={publisher} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={`${origin}${path}`} />
     <meta property="og:title" content={fullTitle} />

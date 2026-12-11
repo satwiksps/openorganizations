@@ -12,9 +12,11 @@
   "scripts": {
     "dev": "node scripts/build-data.mjs && gatsby develop -H 127.0.0.1 -p 8000",
     "start": "pnpm dev",
-    "build": "node scripts/build-data.mjs && node scripts/validate-data.mjs && gatsby clean && gatsby build && node scripts/export-api.mjs && node scripts/postbuild.mjs",
+    "build": "node scripts/build-data.mjs && node scripts/validate-data.mjs && node scripts/validate-community-profiles.mjs && node scripts/validate-starter-kits.mjs && gatsby clean && gatsby build && node scripts/export-api.mjs && node scripts/postbuild.mjs",
     "serve": "gatsby serve -H 127.0.0.1 -p 9000",
     "test": "node --test src/lib/*.test.mjs scripts/*.test.mjs",
+    "test:ui": "playwright test --config=scripts/browser/playwright.config.mjs",
+    "check:live": "node scripts/check-review-site.mjs",
     "data:build": "node scripts/build-data.mjs",
     "data:validate": "node scripts/validate-data.mjs",
     "data:refresh": "node scripts/refresh-data.mjs",
@@ -23,12 +25,18 @@
     "logos:cache": "node scripts/cache-logos.mjs",
     "repo:refresh": "node scripts/refresh-repository.mjs",
     "clean": "gatsby clean",
-    "data:communities": "node scripts/import-community-resources.mjs"
+    "data:communities": "node scripts/import-community-resources.mjs",
+    "data:starter-check": "node scripts/check-starter-sources.mjs"
   },
   "dependencies": {
     "gatsby": "^5.15.0",
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "sharp": "0.32.6",
+    "yaml": "2.8.1"
   }
 }

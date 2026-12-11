@@ -2,13 +2,14 @@ import React from 'react'
 import { Link } from 'gatsby'
 import { ArrowLeft, ArrowUpRight, LayoutGrid, BookOpen, Layers } from 'lucide-react'
 import CommunityFooter from './CommunityFooter'
+import JourneyNav from './JourneyNav'
 import ProgramIcon from './ProgramIcon'
 
 export function Brand() {
   return <Link className="brand" to="/" aria-label="OpenOrganizations home"><img className="brand-symbol" src="/brand-mark.svg" width="36" height="36" alt=""/><span>Open<span className="brand-accent">Organizations</span></span></Link>
 }
 export function Footer() {
-  return <footer className="page-footer"><nav aria-label="Footer"><Link to="/about/">About</Link><Link to="/sources/">Data & sources</Link><Link to="/privacy/">Privacy</Link><a href="/source.tar.gz">Source code <ArrowUpRight size={13}/></a></nav></footer>
+  return <footer className="page-footer"><nav aria-label="Footer"><Link to="/about/">About</Link><Link to="/sources/">Data & sources</Link><Link to="/contributing/">Contributor guide</Link><Link to="/contact/">Contact</Link><Link to="/privacy/">Privacy</Link><a href="/source.tar.gz">Source code <ArrowUpRight size={13}/></a></nav></footer>
 }
 const programs=[['gsoc','GSoC'],['lfx','LFX'],['sob','Summer of Bitcoin'],['esoc','ESoC'],['outreachy','Outreachy'],['c4gt','C4GT'],['sok','Season of KDE']]
 export default function PageLayout({children,backLabel='All organizations',backTo='/',wide=false}) {
@@ -19,7 +20,7 @@ export default function PageLayout({children,backLabel='All organizations',backT
       <div className="inner-sidebar-bottom"><CommunityFooter compact/><Footer/></div>
     </aside>
     <div className="inner-workspace"><header className="inner-mobile-header"><Brand/><nav aria-label="Mobile navigation"><Link to="/">Organizations</Link><Link to="/programs/" activeClassName="is-current">Programs</Link><Link to="/proposals/" activeClassName="is-current">Proposals</Link></nav></header>
-      <div className="inner-breadcrumb"><Link to={backTo}><ArrowLeft size={15}/>{backLabel}</Link><a href="https://github.com/satwiksps/openorganizations" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13}/></a></div>
+      <JourneyNav/><div className="inner-breadcrumb"><Link to={backTo}><ArrowLeft size={15}/>{backLabel}</Link><a href="https://github.com/satwiksps/openorganizations" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13}/></a></div>
       <main id="main-content" className={`content-page ${wide?'content-page-wide':''}`}>{children}</main><div className="inner-mobile-footer"><CommunityFooter compact/><Footer/></div>
     </div>
   </div>

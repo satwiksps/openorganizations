@@ -9,6 +9,18 @@ const organizations = [
 ];
 const today = "2026-09-28";
 
+test("multiple years intersect and retain program, term and application scope", () => {
+  assert.deepEqual(filterOrganizations(organizations, { years: [2024, 2025] }, today).map(o => o.id), ["alpha"]);
+  assert.deepEqual(filterOrganizations(organizations, { program: "gsoc", years: [2024, 2025] }, today), []);
+  assert.deepEqual(filterOrganizations(organizations, { years: [2024, 2025], terms: ["fall"] }, today), []);
+  assert.deepEqual(filterOrganizations(organizations, { years: [2024, 2025], applicationsOpen: true }, today), []);
+  assert.deepEqual(getProgramCounts(organizations, [{ id: "gsoc" }, { id: "lfx" }], { years: [2024, 2025] }, today), { all: 1, gsoc: 0, lfx: 0 });
+  const facets = getDirectoryFacets(organizations, { years: [2024] }, today);
+  assert.equal(facets.years.find(y => y.value === "2025").count, 1);
+  const duplicate = [{ ...organizations[1], participations: [organizations[1].participations[0], organizations[1].participations[0]] }];
+  assert.deepEqual(filterOrganizations(duplicate, { years: [2024, 2025] }, today), []);
+});
+
 test("program and year must match the same participation", () => {
   assert.deepEqual(filterOrganizations(organizations, { program: "gsoc", years: ["2025"] }, today).map(org => org.id), ["beta", "gamma"]);
   assert.deepEqual(getMatchingParticipations(organizations[0], { program: "gsoc", years: ["2025"] }, today), []);

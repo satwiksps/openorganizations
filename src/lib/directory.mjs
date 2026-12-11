@@ -98,7 +98,10 @@ export function filterOrganizations(organizations, input = {}, today) {
   const filters = normalizeFilters(input);
   const terms = fold(filters.q).trim().split(/\s+/).filter(Boolean);
   return organizations.filter(organization => {
-    if (!getMatchingParticipations(organization, filters, today).length) return false;
+    const matching = getMatchingParticipations(organization, filters, today);
+    if (!matching.length) return false;
+    // Each selected year must have evidence within the same program/term/status scope.
+    if (!filters.years.every(year => matching.some(p => String(p.year) === year))) return false;
     if (!hasAny(filters.categories, [organization.category])) return false;
     if (!hasAny(filters.technologies, strings(organization.technologies))) return false;
     if (!hasAny(filters.topics, strings(organization.topics))) return false;
@@ -126,6 +129,10 @@ export function getDirectoryFacets(organizations, input = {}, today) {
       const values = key === "terms" ? getMatchingParticipations(organization, withoutFacet, today).map(p => p.cohort).filter(Boolean) : key === "years" ? getMatchingParticipations(organization, withoutFacet, today).map(participation => String(participation.year))
         : key === "categories" ? [organization.category] : strings(organization[key]);
       (["years", "terms"].includes(key) ? unique(values) : facetValues(values)).forEach(value => counts.set(value, (counts.get(value) || 0) + 1));
+    }
+    if (key === "years" && filters.years.length) {
+      // Year counts preview adding a year to the intersection, rather than an OR total.
+      for (const value of counts.keys()) counts.set(value, filterOrganizations(matching, { ...filters, years: unique([...filters.years, value]) }, today).length);
     }
     filters[key].forEach(value => { if (!counts.has(value)) counts.set(value, 0); });
     facets[key] = [...counts].map(([value, count]) => ({ value, label: labels.get(value) || value, count }))

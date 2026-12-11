@@ -1,4 +1,5 @@
 import React from "react";
+import SaveProject from './SaveProject';
 import OrgLogo from './OrgLogo';
 import { Link } from "gatsby";
 import { ArrowUpRight } from "lucide-react";
@@ -37,6 +38,7 @@ export default function OrganizationCard({ organization, filters, programs, toda
         {(organization.subOrganizationCount>0 || organization.proposalCount>0)&&<p className="card-resources">{organization.subOrganizationCount>0&&<span>{organization.subOrganizationCount} sub-organizations</span>}{organization.proposalCount>0&&<span>{organization.proposalCount} {organization.proposalCount === 1 ? 'proposal' : 'proposals'}</span>}</p>}
         {open && <p className="organization-meta application-open"><span aria-hidden="true" />Applications open</p>}
       </Link>
+      <div className="card-save"><SaveProject id={organization.starterKitId||organization.slug} name={organization.name}/></div>
     </article>
   );
 }

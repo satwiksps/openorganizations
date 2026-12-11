@@ -1,0 +1,24 @@
+name: Starter kit correction or maintainer review
+description: Improve contributor guidance using public project sources.
+title: '[Starter kit] '
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project or starter-kit URL
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Proposed corrections or contribution opportunities
+      description: Include setup, tests, code ownership, platform requirements, and public communication channels where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public evidence
+      description: Link official documentation. For a maintainer review, include evidence of your project role and explicit approval of the proposed kit revision. A self-declared role alone does not establish verification.
+    validations:
+      required: true

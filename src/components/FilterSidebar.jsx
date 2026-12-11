@@ -12,6 +12,7 @@ function FilterGroup({ name, label, options, selected, onToggle }) {
     <fieldset className={`filter-group filter-group-${name}`}>
       <legend><button type="button" className="filter-group-toggle" aria-expanded={!collapsed} aria-controls={`${id}-options`} onClick={() => setCollapsed(value => !value)}>{label}{selected.length > 0 && <span>{selected.length}</span>}<ChevronDown size={14} aria-hidden="true" /></button></legend>
       <div id={`${id}-options`} hidden={collapsed}>
+      {name === "years" && <p className="filter-hint">Participated in every selected year.</p>}
       {options.length > 10 && (
         <div className="filter-search"><Search size={13} aria-hidden="true" /><input aria-label={`Find ${label.toLowerCase()}`} type="search" value={search} placeholder={`Find ${label.toLowerCase()}…`} onChange={event => setSearch(event.target.value)} /></div>
       )}
@@ -33,7 +34,7 @@ function FilterGroup({ name, label, options, selected, onToggle }) {
 export default function FilterSidebar({ filters, facets, onToggle, onReset, filterCount }) {
   return (
     <div className="filter-sidebar">
-      <div className="filter-heading"><h2><SlidersHorizontal size={16} aria-hidden="true" />Filters{filterCount > 0 && <span className="filter-total">{filterCount}</span>}</h2><button type="button" className="reset-filters" onClick={onReset} disabled={!filterCount && !filters.q && filters.program === "all"}><RotateCcw size={13} aria-hidden="true" />Reset</button></div>
+      <div className="filter-heading"><h2><SlidersHorizontal size={16} aria-hidden="true" />Filters{filterCount > 0 && <span className="filter-total">{filterCount}</span>}</h2><button type="button" className="reset-filters" onClick={onReset} disabled={!filterCount && !filters.q && !filters.applicationsOpen && filters.program === "all" && filters.sort === "name"}><RotateCcw size={13} aria-hidden="true" />Reset</button></div>
       <FilterGroup name="years" label="Years" options={facets.years} selected={filters.years} onToggle={onToggle} />
       {filters.program === 'lfx' && <FilterGroup name="terms" label="Terms" options={facets.terms} selected={filters.terms} onToggle={onToggle} />}
       <FilterGroup name="categories" label="Categories" options={facets.categories} selected={filters.categories} onToggle={onToggle} />

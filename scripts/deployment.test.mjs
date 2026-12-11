@@ -22,7 +22,11 @@ async function withFixture(run) {
   }
 }
 
-test('postbuild derives canonical sitemap routes from built HTML and excludes 404', () => withFixture(async root => {
+test('postbuild derives canonical sitemap routes and excludes error and personal tool pages', () => withFixture(async root => {
+  for (const route of ['workspace', 'compare']) {
+    await mkdir(join(root, 'public', route), { recursive: true })
+    await writeFile(join(root, 'public', route, 'index.html'), '<meta name="robots" content="noindex">')
+  }
   const result = await postbuild({ root, siteUrl: 'https://directory.example', adsClient: '' })
   assert.deepEqual(result.routes, ['/', '/about/'])
   const sitemap = await readFile(join(root, 'public/sitemap.xml'), 'utf8')

@@ -1,0 +1,1866 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "networkx",
+      "name": "NetworkX",
+      "repository": "networkx/networkx",
+      "organizationSlug": "networkx",
+      "aliases": [
+        "NetworkX",
+        "networkx"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Graphs",
+        "Algorithms",
+        "Science"
+      ],
+      "summary": "A Python library for studying networks and relationships.",
+      "prerequisites": "Python functions, basic graph terminology, and pytest.",
+      "firstTask": "Start with an example or a regression test for a small graph.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read NetworkX’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://networkx.org/documentation/stable/developer/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://networkx.org/documentation/stable/developer/contribute.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://networkx.org/documentation/stable/developer/contribute.html#testing"
+        }
+      ],
+      "guide": "https://networkx.org/documentation/stable/developer/",
+      "codeAreas": [
+        {
+          "path": "networkx/algorithms",
+          "url": "https://github.com/networkx/networkx/tree/HEAD/networkx/algorithms"
+        },
+        {
+          "path": "networkx/classes",
+          "url": "https://github.com/networkx/networkx/tree/HEAD/networkx/classes"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/networkx/networkx/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a graph algorithm",
+        "task": "Compare an algorithm with its mathematical definition and test edge cases."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://networkx.org/documentation/stable/developer/",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://networkx.org/documentation/stable/developer/contribute.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://networkx.org/documentation/stable/developer/contribute.html#testing",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "testCommand": {
+        "command": "pytest --pyargs networkx",
+        "note": "After the editable development install and test dependencies are installed.",
+        "sourceUrl": "https://networkx.org/documentation/stable/developer/contribute.html#testing"
+      }
+    },
+    {
+      "id": "sympy",
+      "name": "SymPy",
+      "repository": "sympy/sympy",
+      "organizationSlug": "sympy",
+      "aliases": [
+        "SymPy",
+        "sympy"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Mathematics",
+        "Education"
+      ],
+      "summary": "A computer algebra library for symbolic mathematical expressions.",
+      "prerequisites": "Python, basic algebra, and symbolic rather than floating-point results.",
+      "firstTask": "Reproduce an expression that simplifies incorrectly; write the expected expression first.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read SymPy’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://docs.sympy.org/latest/contributing/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://docs.sympy.org/latest/contributing/new-contributors-guide/dev-setup.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://docs.sympy.org/latest/modules/testing/index.html"
+        }
+      ],
+      "guide": "https://docs.sympy.org/latest/contributing/",
+      "codeAreas": [
+        {
+          "path": "sympy/core",
+          "url": "https://github.com/sympy/sympy/tree/HEAD/sympy/core"
+        },
+        {
+          "path": "sympy/functions",
+          "url": "https://github.com/sympy/sympy/tree/HEAD/sympy/functions"
+        },
+        {
+          "path": "sympy/printing",
+          "url": "https://github.com/sympy/sympy/tree/HEAD/sympy/printing"
+        }
+      ],
+      "intermediate": {
+        "title": "Follow expression evaluation",
+        "task": "Trace construction and simplification, including assumptions about symbols."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://docs.sympy.org/latest/contributing/",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/sympy/sympy/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://docs.sympy.org/latest/contributing/new-contributors-guide/dev-setup.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://docs.sympy.org/latest/modules/testing/index.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "scikit-image",
+      "name": "scikit-image",
+      "repository": "scikit-image/scikit-image",
+      "organizationSlug": "scikit-image",
+      "aliases": [
+        "scikit-image",
+        "scikit-image"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Images",
+        "Computer vision",
+        "Science"
+      ],
+      "summary": "Image-processing algorithms for scientific Python.",
+      "prerequisites": "Python, NumPy arrays, image shapes, and numeric dtypes.",
+      "firstTask": "Run a gallery example, then investigate a small image-shape or dtype edge case.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read scikit-image’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://scikit-image.org/docs/stable/development/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://scikit-image.org/docs/stable/development/"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://scikit-image.org/docs/stable/development/"
+        }
+      ],
+      "guide": "https://scikit-image.org/docs/stable/development/",
+      "codeAreas": [
+        {
+          "path": "src/skimage",
+          "url": "https://github.com/scikit-image/scikit-image/tree/HEAD/src/skimage"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/scikit-image/scikit-image/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Investigate an image algorithm",
+        "task": "Check boundary handling and dtype conversion against a small synthetic image."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://scikit-image.org/docs/stable/development/",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/scikit-image/scikit-image/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "repository": "opencv/opencv",
+      "organizationSlug": "opencv",
+      "aliases": [
+        "OpenCV",
+        "opencv"
+      ],
+      "skills": [
+        "C++",
+        "Python"
+      ],
+      "topics": [
+        "Computer vision",
+        "Images"
+      ],
+      "summary": "Computer-vision algorithms with C++ implementations and Python bindings.",
+      "prerequisites": "For core work: C++, CMake, and image representations. Python helps with reproductions.",
+      "firstTask": "Reproduce one image-processing problem with a tiny input before changing core code.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read OpenCV’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://github.com/opencv/opencv/wiki/How_to_contribute"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://github.com/opencv/opencv/wiki/How_to_contribute"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://github.com/opencv/opencv/wiki/How_to_contribute"
+        }
+      ],
+      "guide": "https://github.com/opencv/opencv/wiki/How_to_contribute",
+      "codeAreas": [
+        {
+          "path": "modules/imgproc",
+          "url": "https://github.com/opencv/opencv/tree/HEAD/modules/imgproc"
+        },
+        {
+          "path": "modules/core",
+          "url": "https://github.com/opencv/opencv/tree/HEAD/modules/core"
+        },
+        {
+          "path": "samples",
+          "url": "https://github.com/opencv/opencv/tree/HEAD/samples"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a vision operator",
+        "task": "Follow an operator through implementation and tests, including empty inputs and image depth."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://github.com/opencv/opencv/wiki/How_to_contribute",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/opencv/opencv/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "etcd",
+      "name": "etcd",
+      "repository": "etcd-io/etcd",
+      "organizationSlug": "etcd",
+      "aliases": [
+        "etcd",
+        "etcd"
+      ],
+      "skills": [
+        "Go"
+      ],
+      "topics": [
+        "Distributed systems",
+        "Cloud"
+      ],
+      "summary": "A distributed key-value store for coordinating infrastructure.",
+      "prerequisites": "Go, basic concurrency, and distributed-system failure modes for core changes.",
+      "firstTask": "Begin with documentation, a client reproduction, or an isolated unit test before consensus code.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "platformNote": "The current contributor guide supports linux-amd64 for its development environment, with manual or devcontainer setup. Other environments are not claimed as supported here.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read etcd’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://github.com/etcd-io/etcd/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://github.com/etcd-io/etcd/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://github.com/etcd-io/etcd/blob/main/CONTRIBUTING.md"
+        }
+      ],
+      "guide": "https://github.com/etcd-io/etcd/blob/main/CONTRIBUTING.md",
+      "codeAreas": [
+        {
+          "path": "client/v3",
+          "url": "https://github.com/etcd-io/etcd/tree/HEAD/client/v3"
+        },
+        {
+          "path": "server",
+          "url": "https://github.com/etcd-io/etcd/tree/HEAD/server"
+        },
+        {
+          "path": "tests",
+          "url": "https://github.com/etcd-io/etcd/tree/HEAD/tests"
+        }
+      ],
+      "intermediate": {
+        "title": "Follow a client request",
+        "task": "Trace client-to-server handling and inspect cancellation, retries, and failure tests."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://github.com/etcd-io/etcd/blob/main/CONTRIBUTING.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/etcd-io/etcd/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "repository": "prometheus/prometheus",
+      "organizationSlug": "prometheus",
+      "aliases": [
+        "Prometheus",
+        "prometheus"
+      ],
+      "skills": [
+        "Go"
+      ],
+      "topics": [
+        "Monitoring",
+        "Metrics",
+        "Cloud"
+      ],
+      "summary": "A monitoring server that stores and queries time-series metrics.",
+      "prerequisites": "Go and metrics concepts; query work also needs PromQL familiarity.",
+      "firstTask": "Use a small query or scrape example to reproduce behavior and find the closest test.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Prometheus’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://github.com/prometheus/prometheus/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://github.com/prometheus/prometheus/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://github.com/prometheus/prometheus/blob/main/CONTRIBUTING.md"
+        }
+      ],
+      "guide": "https://github.com/prometheus/prometheus/blob/main/CONTRIBUTING.md",
+      "codeAreas": [
+        {
+          "path": "promql",
+          "url": "https://github.com/prometheus/prometheus/tree/HEAD/promql"
+        },
+        {
+          "path": "scrape",
+          "url": "https://github.com/prometheus/prometheus/tree/HEAD/scrape"
+        },
+        {
+          "path": "storage",
+          "url": "https://github.com/prometheus/prometheus/tree/HEAD/storage"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a query",
+        "task": "Follow parsing and evaluation; establish correctness before optimization."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://github.com/prometheus/prometheus/blob/main/CONTRIBUTING.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/prometheus/prometheus/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "testCommand": {
+        "command": "make test",
+        "note": "Run from the repository root after installing the documented development prerequisites.",
+        "sourceUrl": "https://github.com/prometheus/prometheus/blob/main/CONTRIBUTING.md"
+      }
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "repository": "kubernetes/kubernetes",
+      "organizationSlug": "kubernetes",
+      "aliases": [
+        "Kubernetes",
+        "kubernetes"
+      ],
+      "skills": [
+        "Go"
+      ],
+      "topics": [
+        "Containers",
+        "Cloud"
+      ],
+      "summary": "A system for managing containerized applications across machines.",
+      "prerequisites": "Go, containers, and Kubernetes concepts for code; documentation has a separate workflow.",
+      "firstTask": "Choose one SIG and component, then start with its instructions and a focused test.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Kubernetes’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://www.kubernetes.dev/docs/guide/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://www.kubernetes.dev/docs/guide/"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://www.kubernetes.dev/docs/guide/"
+        }
+      ],
+      "guide": "https://www.kubernetes.dev/docs/guide/",
+      "codeAreas": [
+        {
+          "path": "pkg",
+          "url": "https://github.com/kubernetes/kubernetes/tree/HEAD/pkg"
+        },
+        {
+          "path": "staging",
+          "url": "https://github.com/kubernetes/kubernetes/tree/HEAD/staging"
+        },
+        {
+          "path": "test",
+          "url": "https://github.com/kubernetes/kubernetes/tree/HEAD/test"
+        }
+      ],
+      "intermediate": {
+        "title": "Choose a SIG and component",
+        "task": "Read ownership and design discussions before proposing controller or API changes."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://www.kubernetes.dev/docs/guide/",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/kubernetes/kubernetes/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "repository": "django/django",
+      "organizationSlug": "django-software-foundation",
+      "aliases": [
+        "Django",
+        "django"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Web",
+        "Databases"
+      ],
+      "summary": "A Python web framework with an ORM, templates, and application tools.",
+      "prerequisites": "Python and a small Django application; regression work needs its test suite.",
+      "firstTask": "Reproduce a framework bug in a minimal project, then make a regression test.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Django’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://docs.djangoproject.com/en/dev/internals/contributing/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://docs.djangoproject.com/en/dev/internals/contributing/"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://docs.djangoproject.com/en/dev/internals/contributing/"
+        }
+      ],
+      "guide": "https://docs.djangoproject.com/en/dev/internals/contributing/",
+      "codeAreas": [
+        {
+          "path": "django/db",
+          "url": "https://github.com/django/django/tree/HEAD/django/db"
+        },
+        {
+          "path": "django/forms",
+          "url": "https://github.com/django/django/tree/HEAD/django/forms"
+        },
+        {
+          "path": "tests",
+          "url": "https://github.com/django/django/tree/HEAD/tests"
+        }
+      ],
+      "intermediate": {
+        "title": "Follow a framework regression",
+        "task": "Inspect ORM or form behavior and backwards compatibility across databases."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://docs.djangoproject.com/en/dev/internals/contributing/",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "zulip",
+      "name": "Zulip",
+      "repository": "zulip/zulip",
+      "organizationSlug": "zulip",
+      "aliases": [
+        "Zulip",
+        "zulip"
+      ],
+      "skills": [
+        "Python",
+        "TypeScript"
+      ],
+      "topics": [
+        "Chat",
+        "Web",
+        "Collaboration"
+      ],
+      "summary": "Team chat organized around topics and conversations.",
+      "prerequisites": "Python for backend or TypeScript for frontend; start by using the application.",
+      "firstTask": "Choose one visible behavior in a development environment and find its tests.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing",
+        "Design",
+        "Translation"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Zulip’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html"
+        }
+      ],
+      "guide": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html",
+      "codeAreas": [
+        {
+          "path": "web",
+          "url": "https://github.com/zulip/zulip/tree/HEAD/web"
+        },
+        {
+          "path": "zerver",
+          "url": "https://github.com/zulip/zulip/tree/HEAD/zerver"
+        },
+        {
+          "path": "tools",
+          "url": "https://github.com/zulip/zulip/tree/HEAD/tools"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a full-stack interaction",
+        "task": "Follow a UI action into its API endpoint, permissions, and storage changes."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/zulip/zulip/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Design contribution guide",
+          "url": "https://zulip.readthedocs.io/en/latest/contributing/design-discussions.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Translation contribution guide",
+          "url": "https://zulip.readthedocs.io/en/latest/translating/translating.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "paths": [
+        {
+          "type": "Design",
+          "title": "Join a focused design discussion",
+          "task": "Use Zulip, identify a concrete user task, and contribute evidence or edge cases in the documented design channel before proposing UI changes.",
+          "prerequisites": "Familiarity with the product and an ability to explain a user problem; programming is not required for discussion.",
+          "url": "https://zulip.readthedocs.io/en/latest/contributing/design-discussions.html"
+        },
+        {
+          "type": "Translation",
+          "title": "Translate through the project workflow",
+          "task": "Read the language guidance, join the public translation channel, and work through Zulip’s Weblate project. Preserve variables and test strings in context.",
+          "prerequisites": "Fluency in the target language and familiarity with the project’s terminology.",
+          "url": "https://zulip.readthedocs.io/en/latest/translating/translating.html"
+        }
+      ]
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "repository": "neovim/neovim",
+      "organizationSlug": "neovim",
+      "aliases": [
+        "Neovim",
+        "neovim"
+      ],
+      "skills": [
+        "C",
+        "Lua"
+      ],
+      "topics": [
+        "Editors",
+        "Developer tools"
+      ],
+      "summary": "An extensible text editor with a C core and Lua tooling.",
+      "prerequisites": "Comfort using Neovim, Lua for many tests, and C for core work.",
+      "firstTask": "Reproduce editor behavior with a minimal configuration and find a functional test.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Neovim’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md"
+        }
+      ],
+      "guide": "https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md",
+      "codeAreas": [
+        {
+          "path": "src/nvim",
+          "url": "https://github.com/neovim/neovim/tree/HEAD/src/nvim"
+        },
+        {
+          "path": "test",
+          "url": "https://github.com/neovim/neovim/tree/HEAD/test"
+        },
+        {
+          "path": "runtime",
+          "url": "https://github.com/neovim/neovim/tree/HEAD/runtime"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace an editor operation",
+        "task": "Follow an editing command into the core and its functional test."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/neovim/neovim/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "repository": "godotengine/godot",
+      "organizationSlug": "godot-engine",
+      "aliases": [
+        "Godot Engine",
+        "godot"
+      ],
+      "skills": [
+        "C++",
+        "GDScript"
+      ],
+      "topics": [
+        "Games",
+        "Graphics"
+      ],
+      "summary": "An engine and editor for creating 2D and 3D games.",
+      "prerequisites": "Experience making a small Godot project; engine work requires C++ and build tools.",
+      "firstTask": "Create a tiny reproduction project for one editor or runtime behavior.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing",
+        "Translation"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Godot Engine’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://contributing.godotengine.org/en/latest/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://contributing.godotengine.org/en/latest/"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://contributing.godotengine.org/en/latest/"
+        }
+      ],
+      "guide": "https://contributing.godotengine.org/en/latest/",
+      "codeAreas": [
+        {
+          "path": "editor",
+          "url": "https://github.com/godotengine/godot/tree/HEAD/editor"
+        },
+        {
+          "path": "scene",
+          "url": "https://github.com/godotengine/godot/tree/HEAD/scene"
+        },
+        {
+          "path": "core",
+          "url": "https://github.com/godotengine/godot/tree/HEAD/core"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a scene behavior",
+        "task": "Follow a scene node through the engine and check editor/runtime differences."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://contributing.godotengine.org/en/latest/",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/godotengine/godot/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Translation contribution guide",
+          "url": "https://contributing.godotengine.org/en/latest/development/translations.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "paths": [
+        {
+          "type": "Translation",
+          "title": "Make the editor accessible in another language",
+          "task": "Follow Godot’s Weblate workflow, starting with the editor interface. The official guide asks contributors to use Weblate rather than submit translation changes directly as GitHub PRs.",
+          "prerequisites": "Fluency in the target language and familiarity with Godot’s editor terminology.",
+          "url": "https://contributing.godotengine.org/en/latest/development/translations.html"
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "repository": "git/git",
+      "organizationSlug": "git",
+      "aliases": [
+        "Git",
+        "git"
+      ],
+      "skills": [
+        "C",
+        "Shell"
+      ],
+      "topics": [
+        "Version control",
+        "Developer tools"
+      ],
+      "summary": "A distributed version-control system for tracking project changes.",
+      "prerequisites": "Shell, Git concepts, and C for core work; submissions use a mailing-list workflow.",
+      "firstTask": "Reproduce command behavior in a disposable repository and inspect its shell test.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Git’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://git-scm.com/docs/MyFirstContribution"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://git-scm.com/docs/MyFirstContribution"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://git-scm.com/docs/MyFirstContribution"
+        }
+      ],
+      "guide": "https://git-scm.com/docs/MyFirstContribution",
+      "codeAreas": [
+        {
+          "path": "t",
+          "url": "https://github.com/git/git/tree/HEAD/t"
+        },
+        {
+          "path": "Documentation",
+          "url": "https://github.com/git/git/tree/HEAD/Documentation"
+        },
+        {
+          "path": "builtin",
+          "url": "https://github.com/git/git/tree/HEAD/builtin"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a command and its tests",
+        "task": "Check compatibility and the mailing-list submission workflow before a core change."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://git-scm.com/docs/MyFirstContribution",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/git/git/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "jupyterhub",
+      "name": "JupyterHub",
+      "repository": "jupyterhub/jupyterhub",
+      "organizationSlug": "jupyterhub",
+      "aliases": [
+        "JupyterHub",
+        "jupyterhub"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Notebooks",
+        "Education",
+        "Science"
+      ],
+      "summary": "A service giving multiple users their own notebook servers.",
+      "prerequisites": "Python, HTTP concepts, and notebooks; deployment work can need containers.",
+      "firstTask": "Start with a local development configuration and a session test or documentation improvement.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read JupyterHub’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://jupyterhub.readthedocs.io/en/stable/contributing/"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://jupyterhub.readthedocs.io/en/stable/contributing/setup.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://jupyterhub.readthedocs.io/en/stable/contributing/tests.html"
+        }
+      ],
+      "guide": "https://jupyterhub.readthedocs.io/en/stable/contributing/",
+      "codeAreas": [
+        {
+          "path": "jupyterhub",
+          "url": "https://github.com/jupyterhub/jupyterhub/tree/HEAD/jupyterhub"
+        },
+        {
+          "path": "docs",
+          "url": "https://github.com/jupyterhub/jupyterhub/tree/HEAD/docs"
+        },
+        {
+          "path": "examples",
+          "url": "https://github.com/jupyterhub/jupyterhub/tree/HEAD/examples"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace authentication and spawning",
+        "task": "Follow login and server startup separately, checking permissions and failure handling."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://jupyterhub.readthedocs.io/en/stable/contributing/",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/jupyterhub/jupyterhub/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://jupyterhub.readthedocs.io/en/stable/contributing/setup.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://jupyterhub.readthedocs.io/en/stable/contributing/tests.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "testCommand": {
+        "command": "pytest -v jupyterhub/tests",
+        "note": "After completing the development installation, including test dependencies.",
+        "sourceUrl": "https://jupyterhub.readthedocs.io/en/stable/contributing/tests.html"
+      }
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "repository": "numpy/numpy",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "NumPy",
+        "numpy"
+      ],
+      "skills": [
+        "Python",
+        "C"
+      ],
+      "topics": [
+        "Arrays",
+        "Science"
+      ],
+      "summary": "Array computing used throughout scientific Python.",
+      "prerequisites": "Python and array semantics; compiled work needs C and a native build environment.",
+      "firstTask": "Reproduce an array-shape or dtype behavior and inspect a nearby test first.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read NumPy’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://numpy.org/devdocs/dev/index.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://numpy.org/devdocs/dev/index.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://numpy.org/devdocs/dev/index.html"
+        }
+      ],
+      "guide": "https://numpy.org/devdocs/dev/index.html",
+      "codeAreas": [
+        {
+          "path": "numpy/_core",
+          "url": "https://github.com/numpy/numpy/tree/HEAD/numpy/_core"
+        },
+        {
+          "path": "numpy/linalg",
+          "url": "https://github.com/numpy/numpy/tree/HEAD/numpy/linalg"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/numpy/numpy/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace array dispatch",
+        "task": "Follow Python dispatch into native implementation, checking shapes and dtypes."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://numpy.org/devdocs/dev/index.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/numpy/numpy/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "scipy",
+      "name": "SciPy",
+      "repository": "scipy/scipy",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "SciPy",
+        "scipy"
+      ],
+      "skills": [
+        "Python",
+        "C++"
+      ],
+      "topics": [
+        "Numerical algorithms",
+        "Science"
+      ],
+      "summary": "Algorithms for optimization, integration, statistics, and numerical work.",
+      "prerequisites": "Python, NumPy, and the mathematics of the chosen submodule.",
+      "firstTask": "Choose one submodule and make a small numerical reproduction with a defined tolerance.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read SciPy’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://scipy.github.io/devdocs/dev/contributor/contributor_toc.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://scipy.github.io/devdocs/dev/contributor/contributor_toc.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://scipy.github.io/devdocs/dev/contributor/contributor_toc.html"
+        }
+      ],
+      "guide": "https://scipy.github.io/devdocs/dev/contributor/contributor_toc.html",
+      "codeAreas": [
+        {
+          "path": "scipy/optimize",
+          "url": "https://github.com/scipy/scipy/tree/HEAD/scipy/optimize"
+        },
+        {
+          "path": "scipy/stats",
+          "url": "https://github.com/scipy/scipy/tree/HEAD/scipy/stats"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/scipy/scipy/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Investigate numerical behavior",
+        "task": "Compare a reference calculation and consider convergence, precision, and error bounds."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://scipy.github.io/devdocs/dev/contributor/contributor_toc.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "repository": "pandas-dev/pandas",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "pandas",
+        "pandas"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Data analysis",
+        "Tables"
+      ],
+      "summary": "Tools for manipulating labeled tabular data.",
+      "prerequisites": "Python, DataFrames, indexes, and missing values; some code uses Cython.",
+      "firstTask": "Make a tiny DataFrame example and isolate indexing, types, or missing-value behavior.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "platformNote": "The linked development-environment guide includes platform-specific setup. Follow its compiler and dependency instructions for your operating system.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read pandas’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://pandas.pydata.org/docs/development/contributing.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://pandas.pydata.org/docs/development/contributing_environment.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://pandas.pydata.org/docs/development/contributing.html"
+        }
+      ],
+      "guide": "https://pandas.pydata.org/docs/development/contributing.html",
+      "codeAreas": [
+        {
+          "path": "pandas/core",
+          "url": "https://github.com/pandas-dev/pandas/tree/HEAD/pandas/core"
+        },
+        {
+          "path": "pandas/tests",
+          "url": "https://github.com/pandas-dev/pandas/tree/HEAD/pandas/tests"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/pandas-dev/pandas/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Follow a DataFrame operation",
+        "task": "Trace the public API and test across dtypes and indexes."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://pandas.pydata.org/docs/development/contributing.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/pandas-dev/pandas/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://pandas.pydata.org/docs/development/contributing_environment.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://pandas.pydata.org/docs/development/contributing.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "repository": "matplotlib/matplotlib",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "Matplotlib",
+        "matplotlib"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Visualization",
+        "Graphics",
+        "Science"
+      ],
+      "summary": "A plotting library for figures and visual explanations.",
+      "prerequisites": "Python, basic plotting, and figures, axes, and artists.",
+      "firstTask": "Create the smallest plot showing the issue and choose a unit or image-comparison test.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Matplotlib’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://matplotlib.org/stable/devel/index.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://matplotlib.org/stable/devel/development_setup.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://matplotlib.org/stable/devel/testing.html"
+        }
+      ],
+      "guide": "https://matplotlib.org/stable/devel/index.html",
+      "codeAreas": [
+        {
+          "path": "lib/matplotlib",
+          "url": "https://github.com/matplotlib/matplotlib/tree/HEAD/lib/matplotlib"
+        },
+        {
+          "path": "galleries",
+          "url": "https://github.com/matplotlib/matplotlib/tree/HEAD/galleries"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/matplotlib/matplotlib/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace rendering",
+        "task": "Follow an artist through transforms and rendering, considering backend differences."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://matplotlib.org/stable/devel/index.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/matplotlib/matplotlib/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://matplotlib.org/stable/devel/development_setup.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://matplotlib.org/stable/devel/testing.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "testCommand": {
+        "command": "pytest lib/matplotlib/tests/test_simplification.py::test_clipping",
+        "note": "An example of a focused test after completing the development build. Choose the test relevant to your change.",
+        "sourceUrl": "https://matplotlib.org/stable/devel/testing.html"
+      }
+    },
+    {
+      "id": "scikit-learn",
+      "name": "scikit-learn",
+      "repository": "scikit-learn/scikit-learn",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "scikit-learn",
+        "scikit-learn"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Machine learning",
+        "Statistics"
+      ],
+      "summary": "Interoperable tools for classical machine learning.",
+      "prerequisites": "Python, NumPy, and fit/predict conventions; algorithms need statistical knowledge.",
+      "firstTask": "Reproduce estimator behavior on a tiny deterministic dataset and inspect estimator checks.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "platformNote": "The linked development-environment guide includes platform-specific setup. Follow its compiler and dependency instructions for your operating system.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read scikit-learn’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://scikit-learn.org/stable/developers/contributing.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://scikit-learn.org/stable/developers/development_setup.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://scikit-learn.org/stable/developers/contributing.html"
+        }
+      ],
+      "guide": "https://scikit-learn.org/stable/developers/contributing.html",
+      "codeAreas": [
+        {
+          "path": "sklearn",
+          "url": "https://github.com/scikit-learn/scikit-learn/tree/HEAD/sklearn"
+        },
+        {
+          "path": "examples",
+          "url": "https://github.com/scikit-learn/scikit-learn/tree/HEAD/examples"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/scikit-learn/scikit-learn/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Investigate estimator consistency",
+        "task": "Check API conventions and common estimator tests before changing behavior."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://scikit-learn.org/stable/developers/contributing.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://scikit-learn.org/stable/developers/development_setup.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://scikit-learn.org/stable/developers/contributing.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "testCommand": {
+        "command": "pytest --doctest-modules sklearn/ensemble/_forest.py -k RandomForestClassifier",
+        "note": "A documented docstring check for this estimator, after completing the development installation. Adapt the target to your change.",
+        "sourceUrl": "https://scikit-learn.org/stable/developers/contributing.html"
+      }
+    },
+    {
+      "id": "xarray",
+      "name": "Xarray",
+      "repository": "pydata/xarray",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "Xarray",
+        "xarray"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "topics": [
+        "Data",
+        "Climate",
+        "Science"
+      ],
+      "summary": "Labeled multidimensional arrays for scientific analysis.",
+      "prerequisites": "Python, arrays, coordinates, and dimensions; some work uses Dask.",
+      "firstTask": "Build a small labeled array to isolate alignment without a large external dataset.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Xarray’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://docs.xarray.dev/en/stable/contributing.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://docs.xarray.dev/en/stable/contributing.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://docs.xarray.dev/en/stable/contributing.html"
+        }
+      ],
+      "guide": "https://docs.xarray.dev/en/stable/contributing.html",
+      "codeAreas": [
+        {
+          "path": "xarray/core",
+          "url": "https://github.com/pydata/xarray/tree/HEAD/xarray/core"
+        },
+        {
+          "path": "xarray/tests",
+          "url": "https://github.com/pydata/xarray/tree/HEAD/xarray/tests"
+        },
+        {
+          "path": "doc",
+          "url": "https://github.com/pydata/xarray/tree/HEAD/doc"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace array alignment",
+        "task": "Follow coordinate alignment and broadcasting in eager and lazy execution."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://docs.xarray.dev/en/stable/contributing.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/pydata/xarray/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "bokeh",
+      "name": "Bokeh",
+      "repository": "bokeh/bokeh",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "Bokeh",
+        "bokeh"
+      ],
+      "skills": [
+        "Python",
+        "TypeScript"
+      ],
+      "topics": [
+        "Visualization",
+        "Web"
+      ],
+      "summary": "Interactive visualizations with Python tools and browser rendering.",
+      "prerequisites": "Python for plotting or TypeScript for rendering; browser dev tools help.",
+      "firstTask": "Build a minimal plot and distinguish Python configuration from rendering behavior.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing"
+      ],
+      "platforms": [],
+      "platformNote": "Check the official environment guide for platform-specific dependencies; native builds and Windows setup can differ.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read Bokeh’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://docs.bokeh.org/en/latest/docs/dev_guide.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://docs.bokeh.org/en/latest/docs/dev_guide/setup.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://docs.bokeh.org/en/latest/docs/dev_guide.html"
+        }
+      ],
+      "guide": "https://docs.bokeh.org/en/latest/docs/dev_guide.html",
+      "codeAreas": [
+        {
+          "path": "src/bokeh",
+          "url": "https://github.com/bokeh/bokeh/tree/HEAD/src/bokeh"
+        },
+        {
+          "path": "bokehjs",
+          "url": "https://github.com/bokeh/bokeh/tree/HEAD/bokehjs"
+        },
+        {
+          "path": "tests",
+          "url": "https://github.com/bokeh/bokeh/tree/HEAD/tests"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a plot across runtimes",
+        "task": "Follow Python serialization into browser behavior and choose the correct test layer."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://docs.bokeh.org/en/latest/docs/dev_guide.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/bokeh/bokeh/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Development environment",
+          "url": "https://docs.bokeh.org/en/latest/docs/dev_guide/setup.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Testing / workflow",
+          "url": "https://docs.bokeh.org/en/latest/docs/dev_guide.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14"
+    },
+    {
+      "id": "jupyterlab",
+      "name": "JupyterLab",
+      "repository": "jupyterlab/jupyterlab",
+      "organizationSlug": "numfocus",
+      "aliases": [
+        "JupyterLab",
+        "jupyterlab"
+      ],
+      "skills": [
+        "TypeScript",
+        "Python"
+      ],
+      "topics": [
+        "Notebooks",
+        "Education",
+        "Developer tools"
+      ],
+      "summary": "A browser workspace for notebooks, terminals, and scientific development.",
+      "prerequisites": "TypeScript for frontend packages, Python for server integration, and notebooks.",
+      "firstTask": "Choose one interaction and inspect its package and tests in a development checkout.",
+      "types": [
+        "Code",
+        "Documentation",
+        "Testing",
+        "Translation"
+      ],
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Windows / WSL"
+      ],
+      "platformNote": "The local development guide assumes GNU/Linux, macOS, or Windows Subsystem for Linux. It also provides separate Windows advice; check the current guide before choosing native Windows.",
+      "setup": [
+        {
+          "title": "Prepare your environment",
+          "text": "Read JupyterLab’s current developer instructions and install the prerequisites for your operating system.",
+          "url": "https://jupyterlab.readthedocs.io/en/stable/developer/contributing.html"
+        },
+        {
+          "title": "Build an isolated checkout",
+          "text": "Follow the development installation, which may differ from an end-user installation. Record your branch and tool versions.",
+          "url": "https://jupyterlab.readthedocs.io/en/stable/developer/contributing.html"
+        },
+        {
+          "title": "Establish a test baseline",
+          "text": "Run the documented test target for your chosen component before editing. Save the command and outcome in your workspace.",
+          "url": "https://jupyterlab.readthedocs.io/en/stable/developer/contributing.html"
+        }
+      ],
+      "guide": "https://jupyterlab.readthedocs.io/en/stable/developer/contributing.html",
+      "codeAreas": [
+        {
+          "path": "packages",
+          "url": "https://github.com/jupyterlab/jupyterlab/tree/HEAD/packages"
+        },
+        {
+          "path": "galata",
+          "url": "https://github.com/jupyterlab/jupyterlab/tree/HEAD/galata"
+        },
+        {
+          "path": "docs",
+          "url": "https://github.com/jupyterlab/jupyterlab/tree/HEAD/docs"
+        }
+      ],
+      "intermediate": {
+        "title": "Trace a plugin interaction",
+        "task": "Identify an extension point and test lifecycle and accessibility behavior."
+      },
+      "commonBlocker": "Capture the exact command, operating system, tool versions, and first relevant error. Search existing issues before asking in the public contributor channel.",
+      "review": {
+        "status": "editorial",
+        "note": "Editorial starting path based on official resources; not approved by project maintainers."
+      },
+      "sources": [
+        {
+          "label": "Official contributor guide",
+          "url": "https://jupyterlab.readthedocs.io/en/stable/developer/contributing.html",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Project README",
+          "url": "https://github.com/jupyterlab/jupyterlab/blob/HEAD/README.md",
+          "checkedAt": "2026-11-14"
+        },
+        {
+          "label": "Translation contribution guide",
+          "url": "https://jupyterlab.readthedocs.io/en/stable/developer/internationalization.html",
+          "checkedAt": "2026-11-14"
+        }
+      ],
+      "codeAreasCheckedAt": "2026-11-14",
+      "paths": [
+        {
+          "type": "Translation",
+          "title": "Translate notebook workflows",
+          "task": "Follow the official localization guide to JupyterLab’s Crowdin project. Check how each string appears in the interface and preserve placeholders.",
+          "prerequisites": "Fluency in the target language and familiarity with notebooks.",
+          "url": "https://jupyterlab.readthedocs.io/en/stable/developer/internationalization.html"
+        }
+      ]
+    }
+  ]
+}
